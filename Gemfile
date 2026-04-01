@@ -23,7 +23,7 @@ gem 'sprockets-rails', '>= 3.4.2'
 gem 'slim-rails', '~> 3.6.2'
 gem 'coffee-rails', '~> 5.0'
 gem 'jquery-rails', '~> 4.6.0'
-gem 'jquery-ui-rails', github: 'jquery-ui-rails/jquery-ui-rails', tag: 'v7.0.0'
+gem 'jquery-ui-rails', github: 'jquery-ui-rails/jquery-ui-rails', tag: 'v8.0.0'
 gem 'bootstrap-sass', '~> 3.4'
 gem 'govuk_frontend_toolkit', '~> 3.1.0'
 gem 'govuk_template', '0.12.0'
@@ -87,7 +87,7 @@ gem 'enumerize'
 gem 'prawn', '2.4.0' # fix to 2.4.0 until https://github.com/prawnpdf/prawn/issues/1346 is resolved
 gem 'ttfunk', '~> 1.7.0' # specify prawn dependency version until https://github.com/prawnpdf/prawn/issues/1346 is resolved
 gem 'prawn-table'
-gem 'nokogiri', '~> 1.18.9'
+gem 'nokogiri', '~> 1.19'
 
 # Uploads
 gem 'carrierwave', '~> 2.2.6'
