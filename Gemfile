@@ -4,7 +4,7 @@ git_source(:github) { |name| "https://github.com/#{name}.git" }
 
 ruby '~> 3.2.3'
 
-gem 'rails', '~> 8.0.5.1'
+gem 'rails', '~> 8.1.4.1'
 gem 'websocket-extensions', '~> 0.1.5'
 
 # SSL redirect
@@ -46,7 +46,7 @@ gem 'hashie', '~> 3.5'
 gem 'responders', '~> 3.1.0'
 
 # Rails 4 sanitizer
-gem 'rails-html-sanitizer', '~> 1.6.1'
+gem 'rails-html-sanitizer', '~> 1.7.2'
 
 # JSON
 gem 'json', '~> 2.7.1'
