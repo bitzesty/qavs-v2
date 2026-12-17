@@ -1,8 +1,9 @@
-const { webpackConfig, merge } = require('shakapacker')
+const { generateWebpackConfig, merge } = require('shakapacker')
+
 const customConfig = {
   resolve: {
     extensions: ['.css', '.scss']
   }
 }
 
-module.exports = merge(webpackConfig, customConfig)
+module.exports = merge(generateWebpackConfig(), customConfig)
