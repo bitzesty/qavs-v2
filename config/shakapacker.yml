@@ -26,7 +26,9 @@ development:
     hmr: false
     # Should we show a full-screen overlay in the browser when there are compiler errors or warnings?
     client:
-      overlay: true
+      overlay:
+        errors: true
+        warnings: false
     # Should we use gzip compression?
     compress: true
     # Note that apps that do not check the host are vulnerable to DNS rebinding attacks
