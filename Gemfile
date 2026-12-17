@@ -5,7 +5,7 @@ git_source(:github) { |name| "https://github.com/#{name}.git" }
 ruby '~> 3.2.3'
 
 gem 'rails', '~> 8.1.4.1'
-gem 'websocket-extensions', '~> 0.1.5'
+gem 'websocket-extensions', '~> 0.2.0'
 
 # SSL redirect
 gem 'rack-ssl-enforcer'
@@ -59,7 +59,7 @@ gem 'oj'
 gem 'gon', '>= 6.4.0'
 
 # User authentication & authorization
-gem 'devise', '~> 4.9.3'
+gem 'devise', '~> 5.0.4'
 gem 'devise-authy', '>= 1.10.0'
 gem 'pundit', '~> 2.3.1'
 gem 'devise_zxcvbn', '>= 4.4.1'
@@ -90,7 +90,7 @@ gem 'prawn-table'
 gem 'nokogiri', '~> 1.19'
 
 # Uploads
-gem 'carrierwave', '~> 2.2.6'
+gem 'carrierwave', '~> 2.2.7'
 gem 'google-cloud-storage', '~> 1.34.1'
 gem 'carrierwave-google-storage', github: "bitzesty/carrierwave-google-storage", ref: 'c706a21c6c25045cae2e39bcab5bf594af0bcf46'
 gem 'vigilion', '~> 1.0.4', github: 'vigilion/vigilion-ruby', ref: '7d6a7e5'
@@ -98,7 +98,7 @@ gem 'vigilion-rails', '~> 2.1.0'
 
 # Background jobs
 gem 'sidekiq', '~> 7.2.4'
-gem 'sidekiq-cron', "~> 1.12.0"
+gem 'sidekiq-cron', "~> 2.4.0"
 gem 'fugit', '~> 1.11.1'
 
 # CORS configuration
@@ -131,7 +131,7 @@ gem 'nilify_blanks'
 gem 'curb', '~> 1.0.5'
 
 # Web server
-gem 'puma', '~> 6.4.2'
+gem 'puma', '~> 7.2.1'
 
 # Performance & Error reporting
 gem 'appsignal'
