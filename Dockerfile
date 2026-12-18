@@ -6,7 +6,7 @@ ENV HOME=/app
 WORKDIR /app
 
 RUN apt-get update && \
-    curl -fsSL https://nodesource.com | bash - && \
+    curl -fsSL https://deb.nodesource.com/setup_24.x | bash - && \
     apt-get install -y nodejs && \
     npm install -g yarn@1.22.22
 
