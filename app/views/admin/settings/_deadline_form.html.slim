@@ -24,7 +24,7 @@
               = f.input :trigger_at_month, input_html: { id: kind+'_month', class: 'govuk-date-input__input govuk-input--width-2' }, label_html: { class: 'govuk-date-input__label' }, label: 'Month'
             .govuk-date-input__item
               = f.input :trigger_at_year, input_html: { id: kind+'_year', class: 'govuk-date-input__input govuk-input--width-4' }, label_html: { class: 'govuk-date-input__label' }, label: 'Year'
-        = f.input :trigger_at_time, input_html: { id: kind+'_time' }, as: :select, collection: time_collection_options, label: 'Time'
+        = f.input :trigger_at_time, input_html: { id: kind+'_time' }, as: :select, collection: deadline_time_collection_options(kind), label: 'Time'
         .govuk-button-group
           = f.submit 'Save', class: 'govuk-button btn-submit', aria: { label:"Save changes to #{title}" }
           = button_to "#", class: "govuk-button govuk-button--secondary btn-cancel if-no-js-hide", aria: { label: "Cancel changes to #{title}" } do
