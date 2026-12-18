@@ -30,7 +30,7 @@ gem 'govuk_template', '0.12.0'
 gem "terser", "~> 1.1"
 gem 'js_cookie_rails', '2.1.4'
 gem 'ckeditor5'
-gem 'webpacker'
+gem "shakapacker", "~> 10.3"
 
 # Autolinking in admin mass user mailer
 gem 'rails_autolink'
