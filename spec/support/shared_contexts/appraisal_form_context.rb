@@ -49,15 +49,14 @@ def assert_regular_section_change(section)
       fill_in "assessor_assignment[#{section}_desc]", with: "#{section.humanize} description"
       click_button "Save"
     end
-
-    expect(page).to have_text("Evaluation: Good evidence")
-    expect(page).to have_text("Good impact description")
   end
+
+  saved_section = "#assessment-assessor-#{assessor.id} #{wrapper_class}"
+  expect(page).to have_css(saved_section, text: "Evaluation: Good evidence")
+  expect(page).to have_css(saved_section, text: "#{section.humanize} description")
 end
 
 def assert_verdict_change
-  evaluation = ".evaluation-text"
-
   within "#assessment-assessor-#{assessor.id}" do
     find(".govuk-accordion__section-heading").click
 
@@ -67,10 +66,11 @@ def assert_verdict_change
       fill_in "assessor_assignment[verdict_desc]", with: "Verdict description"
       click_button "Save"
     end
-
-    expect(page).to have_text("Decision: Undecided")
-    expect(page).to have_text("Verdict description")
   end
+
+  saved_section = "#assessment-assessor-#{assessor.id} .form-overall-decision"
+  expect(page).to have_css(saved_section, text: "Decision: Undecided")
+  expect(page).to have_css(saved_section, text: "Verdict description")
 end
 
 def show_path
