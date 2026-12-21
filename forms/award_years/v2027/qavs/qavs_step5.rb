@@ -28,7 +28,7 @@ class AwardYears::V2027::QaeForms
         text :nomination_local_assessment_form_nominee_name, "Group name" do
           header_context %(
             <p class=govuk-body>
-              Questions 1.2 to 1.6 have information pre-filled by the nominator. Please double-check and amend as necessary. It's important that these details are correct so that we can contact the successful group leaders in confidence and use the right group name in any announcement.
+              Questions 1.2 to 1.8 have information pre-filled by the nominator. Please double-check and amend as necessary. It's important that these details are correct so that we can contact the successful group leaders in confidence and use the right group name in any announcement.
             </p>
           )
           sub_ref "E 1.2"
