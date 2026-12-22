@@ -19,7 +19,8 @@ docker-compose run web bundle exec rake db:migrate
 ### Pre-requisites
 
 * Ruby 3.2
-* Rails 7.1
+* Rails 8.1
+* Node.js 24 LTS (24.22.2)
 * Postgresql 9.5+
 * Redis 2.8+
 

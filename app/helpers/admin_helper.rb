@@ -35,11 +35,17 @@ module AdminHelper
   def time_collection_options
     options = []
 
-    for i in 0..24 do
+    for i in 0..23 do
       options << ["#{i.to_s.rjust(2, '0')}:00", 60 * 60 * i]
       options << ["#{i.to_s.rjust(2, '0')}:30", ((60 * 60 * i) + 60 * 60 * 0.5).to_i]
     end
 
+    options
+  end
+
+  def deadline_time_collection_options(kind)
+    options = time_collection_options
+    options << ["23:59", (23.hours + 59.minutes).to_i] if kind == "submission_end"
     options
   end
 end

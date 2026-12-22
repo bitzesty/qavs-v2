@@ -33,6 +33,7 @@ feature "Admin creates nomination", js: true do
       click_link("Start a new nomination")
       click_button("Mark as eligible and create nomination")
 
+      expect(page).to have_current_path(%r{\A/form/\d+})
       expect(page).to have_content("A. Group information")
     end
   end
