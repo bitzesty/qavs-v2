@@ -2,7 +2,7 @@ name: CI
 on: [push]
 jobs:
   test:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     services:
       db:
         image: postgres:12-alpine
@@ -29,20 +29,20 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Install system dependencies
         run: |
           sudo apt-get update
           sudo apt-get -yqq install libcurl4 libcurl3-gnutls libcurl4-openssl-dev
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.231.0
+        uses: ruby/setup-ruby@v1
         with:
           ruby-version: .ruby-version
           bundler-cache: true
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: 16
+          node-version: 24
           cache: yarn
       - name: Setup ChromeDriver
         uses: nanasess/setup-chromedriver@v2

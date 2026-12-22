@@ -4,7 +4,7 @@ git_source(:github) { |name| "https://github.com/#{name}.git" }
 
 ruby '~> 3.2.3'
 
-gem 'rails', '~> 8.0.5.1'
+gem 'rails', '~> 8.1.4.1'
 gem 'websocket-extensions', '~> 0.1.5'
 
 # SSL redirect
@@ -23,13 +23,13 @@ gem 'sprockets-rails', '>= 3.4.2'
 gem 'slim-rails', '~> 3.6.2'
 gem 'coffee-rails', '~> 5.0'
 gem 'jquery-rails', '~> 4.6.0'
-gem 'jquery-ui-rails', github: 'jquery-ui-rails/jquery-ui-rails', tag: 'v7.0.0'
+gem 'jquery-ui-rails', github: 'jquery-ui-rails/jquery-ui-rails', tag: 'v8.0.0'
 gem 'bootstrap-sass', '~> 3.4'
 gem 'govuk_frontend_toolkit', '~> 3.1.0'
 gem 'govuk_template', '0.12.0'
 gem "terser", "~> 1.1"
 gem 'js_cookie_rails', '2.1.4'
-gem 'ckeditor'
+gem 'ckeditor5'
 gem 'webpacker'
 
 # Autolinking in admin mass user mailer
@@ -46,7 +46,7 @@ gem 'hashie', '~> 3.5'
 gem 'responders', '~> 3.1.0'
 
 # Rails 4 sanitizer
-gem 'rails-html-sanitizer', '~> 1.6.1'
+gem 'rails-html-sanitizer', '~> 1.7.2'
 
 # JSON
 gem 'json', '~> 2.7.1'
@@ -87,7 +87,7 @@ gem 'enumerize'
 gem 'prawn', '2.4.0' # fix to 2.4.0 until https://github.com/prawnpdf/prawn/issues/1346 is resolved
 gem 'ttfunk', '~> 1.7.0' # specify prawn dependency version until https://github.com/prawnpdf/prawn/issues/1346 is resolved
 gem 'prawn-table'
-gem 'nokogiri', '~> 1.18.9'
+gem 'nokogiri', '~> 1.19'
 
 # Uploads
 gem 'carrierwave', '~> 2.2.6'
@@ -102,7 +102,7 @@ gem 'sidekiq-cron', "~> 1.12.0"
 gem 'fugit', '~> 1.11.1'
 
 # CORS configuration
-gem 'rack', '~> 2.2.8'
+gem 'rack', '~> 2.2.26'
 gem 'rack-cors', '~> 2.0.1'
 
 # Redis

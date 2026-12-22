@@ -8,7 +8,7 @@ Bundler.require(*Rails.groups)
 
 module Qae
   class Application < Rails::Application
-    config.load_defaults 8.0
+    config.load_defaults 8.1
 
     #initializer :regenerate_require_cache, before: :load_environment_config do
     #  Bootscale.regenerate
