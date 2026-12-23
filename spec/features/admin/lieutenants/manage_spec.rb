@@ -27,6 +27,17 @@ describe "Admin: Lieutenant management" do
     expect(page).to have_content "LL KK"
   end
 
+  it "lists lieutenancy offices by country, then alphabetically" do
+    ceremonial_county.update!(country: "Wales")
+    create(:ceremonial_county, name: "Surrey", country: "England")
+    create(:ceremonial_county, name: "Fife", country: "Scotland")
+    create(:ceremonial_county, name: "Cornwall", country: "England")
+
+    visit new_admin_lieutenant_path
+
+    expect(find_field("Lieutenancy office").all("option").map(&:text)).to eq ["Cornwall", "Surrey", "Fife", "Bounty County"]
+  end
+
   context "with existing lieutenant" do
     before do
       create(:lieutenant, first_name: "Bob", last_name: "Bobbers")
