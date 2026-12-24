@@ -23,7 +23,7 @@ gem 'sprockets-rails', '>= 3.4.2'
 gem 'slim-rails', '~> 3.6.2'
 gem 'coffee-rails', '~> 5.0'
 gem 'jquery-rails', '~> 4.6.0'
-gem 'jquery-ui-rails', github: 'jquery-ui-rails/jquery-ui-rails', tag: 'v8.0.0'
+gem 'jquery-ui-rails', '~> 8.0'
 gem 'bootstrap-sass', '~> 3.4'
 gem 'govuk_frontend_toolkit', '~> 3.1.0'
 gem 'govuk_template', '0.12.0'
@@ -66,7 +66,7 @@ gem 'devise_zxcvbn', '>= 4.4.1'
 gem 'devise-security', github: "devise-security/devise-security", ref: "699b9fafa69abe2d28bf97ea6254e74d3c2473f7"
 
 # GOV.UK Notify support (for mailers)
-gem 'mail-notify', '~> 1.0'
+gem 'mail-notify', '~> 2.1'
 
 # Pagenation
 gem 'kaminari'
@@ -90,9 +90,9 @@ gem 'prawn-table'
 gem 'nokogiri', '~> 1.19'
 
 # Uploads
-gem 'carrierwave', '~> 2.2.7'
+gem 'carrierwave', '~> 3.1.5'
 gem 'google-cloud-storage', '~> 1.34.1'
-gem 'carrierwave-google-storage', github: "bitzesty/carrierwave-google-storage", ref: 'c706a21c6c25045cae2e39bcab5bf594af0bcf46'
+gem 'carrierwave-google-storage', github: 'metaware/carrierwave-google-storage', ref: '2b55cb40a602177242d09e5a65744982d568d2d8'
 gem 'vigilion', '~> 1.0.4', github: 'vigilion/vigilion-ruby', ref: '7d6a7e5'
 gem 'vigilion-rails', '~> 2.1.0'
 
@@ -131,7 +131,7 @@ gem 'nilify_blanks'
 gem 'curb', '~> 1.0.5'
 
 # Web server
-gem 'puma', '~> 7.2.1'
+gem 'puma', '~> 7.2.3'
 
 # Performance & Error reporting
 gem 'appsignal'
@@ -161,7 +161,7 @@ gem 'matrix', '~> 0.4.1'
 
 gem 'rexml', '~> 3.4.2'
 gem 'webrick', '~> 1.8.2'
-gem 'net-imap', '~> 0.4.19'
+gem 'net-imap', '~> 0.6.4'
 
 group :development do
   gem 'letter_opener'

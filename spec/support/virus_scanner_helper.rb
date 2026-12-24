@@ -24,21 +24,7 @@ module VirusScannerHelper
 
   # A null logger that swallows all messages
   def null_logger
-    logger = Object.new
-
-    def logger.info(message = nil)
-      true
-    end
-
-    def logger.error(message = nil)
-      true
-    end
-
-    def logger.debug(message = nil)
-      true
-    end
-
-    logger
+    Logger.new(nil)
   end
 end
 

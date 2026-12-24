@@ -1,15 +1,4 @@
 GIT
-  remote: https://github.com/bitzesty/carrierwave-google-storage.git
-  revision: c706a21c6c25045cae2e39bcab5bf594af0bcf46
-  ref: c706a21c6c25045cae2e39bcab5bf594af0bcf46
-  specs:
-    carrierwave-google-storage (1.0.0)
-      activemodel (>= 3.2.0)
-      addressable
-      carrierwave (>= 1.3.2, < 3)
-      google-cloud-storage (>= 1.30, < 2)
-
-GIT
   remote: https://github.com/devise-security/devise-security.git
   revision: 699b9fafa69abe2d28bf97ea6254e74d3c2473f7
   ref: 699b9fafa69abe2d28bf97ea6254e74d3c2473f7
@@ -18,12 +7,14 @@ GIT
       devise (>= 4.8.1)
 
 GIT
-  remote: https://github.com/jquery-ui-rails/jquery-ui-rails.git
-  revision: f811a328324b4d937e26ae539cc6bbdfbf7830fd
-  tag: v8.0.0
+  remote: https://github.com/metaware/carrierwave-google-storage.git
+  revision: 2b55cb40a602177242d09e5a65744982d568d2d8
+  ref: 2b55cb40a602177242d09e5a65744982d568d2d8
   specs:
-    jquery-ui-rails (7.0.0)
-      railties (>= 3.2.16)
+    carrierwave-google-storage (1.0.0)
+      activemodel (>= 3.2.0)
+      carrierwave (>= 1.3.2, < 4)
+      google-cloud-storage (~> 1.18)
 
 GIT
   remote: https://github.com/paper-trail-gem/paper_trail.git
@@ -184,13 +175,12 @@ GEM
       rack-test (>= 0.6.3)
       regexp_parser (>= 1.5, < 3.0)
       xpath (~> 3.2)
-    carrierwave (2.2.7)
-      activemodel (>= 5.0.0)
-      activesupport (>= 5.0.0)
+    carrierwave (3.1.5)
+      activemodel (>= 6.0.0)
+      activesupport (>= 6.0.0)
       addressable (~> 2.6)
-      image_processing (~> 1.1)
-      marcel (~> 1.0.0)
-      mini_mime (>= 0.1.3)
+      image_processing (>= 1.1, < 3)
+      marcel (>= 1.0.0, < 3)
       ssrf_filter (~> 1.0)
     childprocess (5.1.0)
       logger (~> 1.5)
@@ -237,7 +227,7 @@ GEM
       activerecord (>= 5.a)
       database_cleaner-core (~> 2.0.0)
     database_cleaner-core (2.0.1)
-    date (3.7.0)
+    date (3.7.1)
     debug_inspector (1.2.0)
     decent_decoration (0.0.6)
       decent_exposure (>= 2.0)
@@ -357,13 +347,13 @@ GEM
       googleauth (>= 0.16.2, < 2.a)
       mini_mime (~> 1.0)
     google-logging-utils (0.2.0)
-    googleauth (1.14.0)
+    googleauth (1.18.0)
       faraday (>= 1.0, < 3.a)
       google-cloud-env (~> 2.2)
       google-logging-utils (~> 0.1)
-      jwt (>= 1.4, < 3.0)
-      multi_json (~> 1.11)
+      jwt (>= 1.4, < 4.0)
       os (>= 0.9, < 2.0)
+      pstore (~> 0.1)
       signet (>= 0.16, < 2.a)
     govuk_frontend_toolkit (3.1.0)
       rails (>= 3.1.0)
@@ -382,9 +372,7 @@ GEM
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     ice_nine (0.11.2)
-    image_processing (1.14.0)
-      mini_magick (>= 4.9.5, < 6)
-      ruby-vips (>= 2.0.17, < 3)
+    image_processing (2.3.1)
     io-console (0.9.6)
     irb (1.19.0)
       pp (>= 0.6.0)
@@ -398,10 +386,12 @@ GEM
       rails-dom-testing (>= 1, < 3)
       railties (>= 4.2.0)
       thor (>= 0.14, < 2.0)
+    jquery-ui-rails (8.0.1)
+      railties (>= 3.2.16)
     js_cookie_rails (2.1.4)
       railties (>= 3.1)
     json (2.7.6)
-    jwt (2.10.3)
+    jwt (3.5.0)
       base64
     kaminari (1.2.2)
       activesupport (>= 4.1.0)
@@ -440,12 +430,12 @@ GEM
       net-imap
       net-pop
       net-smtp
-    mail-notify (1.2.0)
-      actionmailer (>= 5.2.4.6)
-      actionpack (>= 5.2.7.1)
-      actionview (>= 5.2.7.1)
-      activesupport (>= 5.2.4.6)
-      notifications-ruby-client (~> 5.1)
+    mail-notify (2.1.0)
+      actionmailer (>= 5.2.8.1)
+      actionpack (>= 5.2.8.1)
+      actionview (>= 5.2.8.1)
+      activesupport (>= 5.2.8.1)
+      notifications-ruby-client (~> 6.0)
       rack (>= 2.1.4.1)
     marcel (1.0.4)
     matrix (0.4.2)
@@ -454,8 +444,6 @@ GEM
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
     mime-types-data (3.2025.0514)
-    mini_magick (5.4.1)
-      logger
     mini_mime (1.1.5)
     minitest (6.1.0)
       drb (~> 2.0)
@@ -463,7 +451,7 @@ GEM
     multi_json (1.15.0)
     multipart-post (2.4.1)
     mutex_m (0.3.0)
-    net-imap (0.4.25)
+    net-imap (0.6.10)
       date
       net-protocol
     net-pop (0.1.2)
@@ -483,14 +471,12 @@ GEM
       racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
-    notifications-ruby-client (5.4.0)
-      jwt (>= 1.5, < 3)
-    oj (3.17.3)
+    notifications-ruby-client (6.5.1)
+      jwt (>= 1.5, < 4)
+    oj (3.17.8)
       bigdecimal (>= 3.0)
-      ostruct (>= 0.2)
     orm_adapter (0.5.0)
     os (1.1.4)
-    ostruct (0.6.3)
     package_json (0.2.0)
     parallel (1.27.0)
     parser (3.3.8.0)
@@ -499,11 +485,10 @@ GEM
     pdf-core (0.9.0)
     pdf-inspector (1.3.0)
       pdf-reader (>= 1.0, < 3.0.a)
-    pdf-reader (2.14.1)
-      Ascii85 (>= 1.0, < 3.0, != 2.0.0)
-      afm (~> 0.2.1)
+    pdf-reader (2.17.0)
+      Ascii85 (>= 1.0, < 4.0, != 2.0.0)
+      afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
-      ruby-rc4
       ttfunk
     pg (1.5.9)
     pg_search (2.3.7)
@@ -528,8 +513,9 @@ GEM
     pry-byebug (3.11.0)
       byebug (~> 12.0)
       pry (>= 0.13, < 0.16)
+    pstore (0.3.0)
     public_suffix (7.1.0)
-    puma (7.2.1)
+    puma (7.2.5)
       nio4r (~> 2.0)
     pundit (2.3.2)
       activesupport (>= 3.0.0)
@@ -546,8 +532,8 @@ GEM
       rack (>= 1.6, < 4)
     rack-cors (2.0.2)
       rack (>= 2.0.0)
-    rack-mini-profiler (3.3.1)
-      rack (>= 1.2.0)
+    rack-mini-profiler (5.0.2)
+      rack (>= 2.1.0)
     rack-proxy (2.0.2)
       rack (>= 2.0, < 4)
     rack-session (1.0.2)
@@ -674,15 +660,11 @@ GEM
       parser (>= 3.3.7.2)
       prism (~> 1.4)
     ruby-progressbar (1.13.0)
-    ruby-rc4 (0.1.5)
-    ruby-vips (2.3.0)
-      ffi (~> 1.12)
-      logger
     ruby2_keywords (0.0.5)
-    rubyzip (3.4.0)
-    sanitize (7.0.0)
-      crass (~> 1.0.2)
-      nokogiri (>= 1.16.8)
+    rubyzip (3.9.0)
+    sanitize (7.0.4)
+      crass (~> 1.0.9)
+      nokogiri (>= 1.19.7)
     sass (3.7.4)
       sass-listen (~> 4.0.0)
     sass-listen (4.0.0)
@@ -719,11 +701,10 @@ GEM
       fugit (~> 1.8, >= 1.11.1)
       globalid (>= 1.0.1)
       sidekiq (>= 6.5.0)
-    signet (0.20.0)
+    signet (0.22.6)
       addressable (~> 2.8)
       faraday (>= 0.17.5, < 3.a)
-      jwt (>= 1.5, < 3.0)
-      multi_json (~> 1.10)
+      jwt (>= 2.2.2, < 4.0)
     simple_form (5.3.1)
       actionpack (>= 5.2)
       activemodel (>= 5.2)
@@ -822,7 +803,7 @@ DEPENDENCIES
   bootstrap-sass (~> 3.4)
   browser (~> 5.3.1)
   capybara (~> 3.39)
-  carrierwave (~> 2.2.7)
+  carrierwave (~> 3.1.5)
   carrierwave-google-storage!
   ckeditor5
   codeclimate_circle_ci_coverage
@@ -851,7 +832,7 @@ DEPENDENCIES
   hiredis
   jbuilder (~> 2.7.0)
   jquery-rails (~> 4.6.0)
-  jquery-ui-rails!
+  jquery-ui-rails (~> 8.0)
   js_cookie_rails (= 2.1.4)
   json (~> 2.7.1)
   kaminari
@@ -859,9 +840,9 @@ DEPENDENCIES
   letter_opener
   listen
   lograge
-  mail-notify (~> 1.0)
+  mail-notify (~> 2.1)
   matrix (~> 0.4.1)
-  net-imap (~> 0.4.19)
+  net-imap (~> 0.6.4)
   nilify_blanks
   nokogiri (~> 1.19)
   oj
@@ -873,7 +854,7 @@ DEPENDENCIES
   prawn (= 2.4.0)
   prawn-table
   pry-byebug
-  puma (~> 7.2.1)
+  puma (~> 7.2.3)
   pundit (~> 2.3.1)
   pusher (~> 2.0.3)
   rack (~> 2.2.26)
