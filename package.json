@@ -2,9 +2,9 @@
   "packageManager": "yarn@1.22.22",
   "dependencies": {
     "@swc/core": "^1.11.0",
-    "compression-webpack-plugin": "^11.1.0",
+    "compression-webpack-plugin": "^12.0.0",
     "css-loader": "^6.8.1",
-    "css-minimizer-webpack-plugin": "^7.0.0",
+    "css-minimizer-webpack-plugin": "^8.0.0",
     "govuk-frontend": "^3.13.0",
     "jquery": "^3.6.1",
     "jquery-migrate": "^1.4.1",
@@ -28,7 +28,6 @@
     "glob-parent": "^5.1.2",
     "json-schema": "^0.4.0",
     "node-forge": "^1.4.4",
-    "node-gyp": "9.4.0",
     "webpack-dev-server": "^6.4.1"
   },
   "babel": {
@@ -39,9 +38,8 @@
   "browserslist": [
     "defaults"
   ],
-  "overrides": {
-    "prebuild": {
-      "node-gyp": "$node-gyp"
-    }
+  "resolutions": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0"
   }
 }
