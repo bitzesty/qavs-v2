@@ -100,8 +100,6 @@ class PerformancePlatformService
       req.body = payload.to_json
 
       res = Net::HTTP.start(uri.host, uri.port, use_ssl: true) do |http|
-        http.verify_mode = OpenSSL::SSL::VERIFY_NONE
-        http.ssl_version = :SSLv3
         http.request req
       end
 

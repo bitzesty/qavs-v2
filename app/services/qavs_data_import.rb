@@ -255,7 +255,7 @@ class QavsDataImport
       http.request(req)
     end
 
-    open(Rails.root.join("tmp/#{original_file_name(uri)}"), "wb") do |file|
+    File.open(Rails.root.join("tmp/#{original_file_name(uri)}"), "wb") do |file|
       file.write(resp.body)
     end
   end

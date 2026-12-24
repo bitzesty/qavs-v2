@@ -1,11 +1,8 @@
 # -*- coding: utf-8 -*-
-require 'open-uri'
-
 module QaePdfForms::General::DrawElements
   DEFAULT_OFFSET = 110.mm
   IMAGES_PATH = "#{Rails.root}/app/assets/images/".freeze
   LOGO_ICON = "KAVS-logo_tall_grey_3x.png".freeze
-  ATTACHMENT_ICON = "icon-attachment.png".freeze
   ALERT_ICON = "icon-important-print.png".freeze
   ALERT_BIG_ICON = "icon-important-big-print.png".freeze
 
@@ -19,38 +16,8 @@ module QaePdfForms::General::DrawElements
     end
   end
 
-  def attachment_icon(attachment_file)
-    case attachment_file.file.extension.to_s
-    when *FileUploader::POSSIBLE_IMG_EXTENSIONS
-      attachment_path(attachment_file)
-    else
-      "#{IMAGES_PATH}#{ATTACHMENT_ICON}"
-    end
-  end
-
-  def path_to_attachment_file(attachment_file, link=false)
-    file = attachment_icon(attachment_file)
-
-    if Rails.env.production?
-      open(file)
-    else
-      file
-    end
-  end
-
   def draw_link_with_file_attachment(attachment, description)
     default_bottom_margin
-
-    # FIXME: https://app.getsentry.com/bit-zesty-client-apps/qae/issues/101873287/
-    # Prawn::Errors::UnsupportedImageType
-    # PNG uses unsupported interlace method
-    # Uncomment me once you solve issue with wrong file formats
-    #
-    # image path_to_attachment_file(attachment.file),
-    #       fit: [35, 35],
-    #       align: :left
-
-    # move_up 17
 
     base_link_sceleton(
       attachment_path(attachment.file, true),
