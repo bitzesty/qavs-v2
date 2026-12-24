@@ -134,7 +134,7 @@ gem 'curb', '~> 1.0.5'
 gem 'puma', '~> 7.2.3'
 
 # Performance & Error reporting
-gem 'appsignal'
+gem 'appsignal', '~> 5.0', '>= 5.0.8'
 gem 'web-console', '~> 4.2.1'
 
 # Log formatting
