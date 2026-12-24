@@ -26,7 +26,7 @@ environment rails_env
 # Only define worker boot block if running in cluster mode
 worker_count = Integer(ENV.fetch("WEB_CONCURRENCY") { development_mode ? 0 : 2 })
 if worker_count > 0
-  on_worker_boot do
+  before_worker_boot do
     # Worker specific setup for Rails 4.1+
     # See: https://devcenter.heroku.com/articles/deploying-rails-applications-with-the-puma-web-server#on-worker-boot
     ActiveRecord::Base.establish_connection
