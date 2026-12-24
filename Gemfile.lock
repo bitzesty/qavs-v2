@@ -141,7 +141,7 @@ GEM
     afm (0.2.2)
     amoeba (3.0.0)
       activerecord (>= 3.2.6)
-    appsignal (4.5.13)
+    appsignal (5.0.9)
       logger
       rack (>= 2.0.0)
     ast (2.4.3)
@@ -797,7 +797,7 @@ DEPENDENCIES
   active_hash
   activerecord-import
   amoeba (= 3.0.0)
-  appsignal
+  appsignal (~> 5.0, >= 5.0.8)
   binding_of_caller
   bootscale
   bootstrap-sass (~> 3.4)
