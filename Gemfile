@@ -108,7 +108,7 @@ gem 'rack-cors', '~> 2.0.1'
 # Redis
 gem 'hiredis'
 gem 'redis', '~> 5.1.0'
-gem 'connection_pool'
+gem 'connection_pool', '~> 2.5' # Sidekiq 7.2's scheduler crashes on 3.x
 
 # We use it for communicating with api.debounce.io
 gem 'rest-client'
