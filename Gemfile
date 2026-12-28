@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 git_source(:github) { |name| "https://github.com/#{name}.git" }
 
-ruby '~> 3.2.3'
+ruby '~> 4.0.10'
 
 gem 'rails', '~> 8.1.4.1'
 gem 'websocket-extensions', '~> 0.2.0'
@@ -120,6 +120,10 @@ gem 'pusher', '~> 2.0.3'
 
 # Text Search
 gem 'pg_search', "~> 2.3.6"
+
+# No longer bundled with Ruby
+gem 'csv'
+gem 'ostruct'
 
 # YAML/Hash loading
 gem 'active_hash'

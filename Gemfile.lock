@@ -217,11 +217,12 @@ GEM
     cronex (0.15.0)
       tzinfo
       unicode (>= 0.4.4.5)
+    csv (3.3.9)
     cucumber-gherkin (32.1.1)
       cucumber-messages (> 25, < 28)
     cucumber-messages (27.2.0)
-    cuke_modeler (3.24.0)
-      cucumber-gherkin (< 33.0)
+    cuke_modeler (3.31.0)
+      cucumber-gherkin (< 43.0)
     curb (1.0.9)
     database_cleaner-active_record (2.2.1)
       activerecord (>= 5.a)
@@ -477,6 +478,7 @@ GEM
       bigdecimal (>= 3.0)
     orm_adapter (0.5.0)
     os (1.1.4)
+    ostruct (0.6.3)
     package_json (0.2.0)
     parallel (1.27.0)
     parser (3.3.8.0)
@@ -788,6 +790,7 @@ PLATFORMS
   arm64-darwin-21
   arm64-darwin-23
   arm64-darwin-25
+  arm64-darwin-27
   x86_64-darwin-22
   x86_64-darwin-23
   x86_64-darwin-24
@@ -810,6 +813,7 @@ DEPENDENCIES
   coffee-rails (~> 5.0)
   connection_pool (~> 2.5)
   country_select (~> 8.0.2)
+  csv
   curb (~> 1.0.5)
   database_cleaner-active_record (~> 2.2.0)
   decent_decoration
@@ -846,6 +850,7 @@ DEPENDENCIES
   nilify_blanks
   nokogiri (~> 1.19)
   oj
+  ostruct
   paper_trail!
   pdf-inspector
   pg
@@ -903,7 +908,7 @@ DEPENDENCIES
   wicked (~> 2.0.0)
 
 RUBY VERSION
-   ruby 3.2.3p157
+  ruby 4.0.10
 
 BUNDLED WITH
-   2.4.19
+  4.0.20
