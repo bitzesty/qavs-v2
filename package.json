@@ -27,7 +27,7 @@
     "ansi-html": "0.0.8",
     "glob-parent": "^5.1.2",
     "json-schema": "^0.4.0",
-    "node-forge": "^1.4.4",
+    "node-forge": "^1.5.0",
     "webpack-dev-server": "^6.4.1"
   },
   "babel": {
